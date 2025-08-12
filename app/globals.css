@@ -1,0 +1,19 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root{ color-scheme: dark; }
+html,body{ background: theme(colors.bg); color: theme(colors.fg); overflow-x:hidden }
+img{ filter: grayscale(100%); transition: filter .35s ease }
+img:hover{ filter: grayscale(0%) }
+.link{ @apply opacity-90 hover:opacity-100 }
+.btn{ @apply inline-block rounded-full border border-border bg-panel px-4 py-2; }
+.btn-primary{ @apply font-semibold text-black; background: linear-gradient(180deg,#cbb27f,#a98b53); }
+.container{ @apply max-w-6xl mx-auto px-5; }
+.card{ @apply bg-card border border-border rounded-2xl p-4; }
+.badge{ @apply inline-block rounded-full border border-border bg-panel text-sm px-2 py-1 text-gray-200; }
+.hero-bleed{ padding:0 }
+.hero-media{ position:relative; left:50%; right:50%; margin-left:-50vw; margin-right:-50vw; width:100vw; max-width:100vw }
+.hero-media img{ width:100%; height:auto; display:block; border:0; border-radius:0 }
+nav.sticky{ @apply sticky top-0 z-50 bg-black/60 backdrop-blur-md border-b border-border }
